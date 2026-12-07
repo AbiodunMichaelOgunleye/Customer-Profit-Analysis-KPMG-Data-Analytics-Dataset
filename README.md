@@ -1,5 +1,3 @@
-# Customer-Profit-Analysis-KPMG-Data-Analytics-Dataset
-Excel data cleaning and Power BI dashboard analyzing customer profit for a bicycle retailer (KPMG practice dataset).
 # Customer Profit Analysis: KPMG Data Analytics Dataset
 
 Data cleaning in Excel, then an interactive Power BI dashboard, for **Sprocket Central Pty Ltd**, a fictional Australian bicycle and accessories company.
