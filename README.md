@@ -4,7 +4,7 @@ Data cleaning in Excel, then an interactive Power BI dashboard, for **Sprocket C
 
 > Independent portfolio project using KPMG's publicly available, fictional Data Analytics practice dataset. I did not take part in the KPMG program; this is my own analysis. The data files are not included in this repository.
 
-![Power BI dashboard](images/dashboard.png.PNG)
+![Power BI dashboard](images/dashboard.png)
 
 ## Business problem
 
